@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card" role="main" aria-labelledby="title">
+  <header class="top">
+
+  <div>
+    <h1>Day 1:Weather App</h1>
+    <p class="lead">Fetch real-time weather for any city using an API(OperWeatherMap).</p>
+  </div>
+  <header>
+    <section class="search">
+      <label class="sr-only" for="city">City</label>
+      <input id="city" type="search" placeholder="Enter city(e.g Dubai)" autocomplete="off"/>
+      <button id="searchBtn" class="btn">Search</button>
+    </section>
+
+    <section id="result" class="result hidden" aria-live="polite">
+    <div class="row">
+      <div class="left">
+        <h2 id="cityName">-</h2>
+        <div class="meta">
+          <span id="desc">-</span>.<span id="localTime">-</span>
+        </div>
+        <div class="temp-row">
+          <div class="temp">
+            <span id="temp">-</span><small><sup>o</sup>C</small>
+          </div>
+          <div class="icon-wrap">
+            <img id="icon" src="" alt="">
+          </div>
+        </div>
+
+        <div class="stats">
+          <div>Humidity:<strong id="humidity">-</strong>%</div>
+          <div>Wind:<strong id="wind">-<strong>m/s</strong></div>
+          <div>Sunrise:<strong id="sunrise">-</strong></div>
+          <div>Sunset:<strong id="sunset"></strong></div>
+        </div>
+      </div>
+
+      <div class="right">
+        <div id="mapPlaceholder" class="map">Map/extra content</div>
+      </div>
+    </div>
+    </section>
+
+    <div id="status" class="status muted">Enter a city and press Search.</div>
+
+    <details style="margin-top: 14px">
+      <summary>How it works (short)</summary>
+      <p class="small"`script.js` builds the API URL,fetches the current JSON,extracts relevant fields and updates the DOM.It uses `async/await`,handles common errors,and formats times using the timezone offset returned by the API. ></p>
+    </details>
+    </main>
+
+</body>
+</html>
