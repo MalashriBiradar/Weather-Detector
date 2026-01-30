@@ -19,6 +19,13 @@ html,body{
 }
 
 body{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding:28px;
+}
+
+.card{
   width: min(920px,96%);
   background: linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));
   border-radius: 12px;
